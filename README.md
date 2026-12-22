@@ -1,4 +1,4 @@
-<img src="docs/icon.png" width="64" height="64" alt="">
+<img src="docs/icon.png" width="128" height="128" alt="">
 
 # TUIkit Specs
 
