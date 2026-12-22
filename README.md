@@ -1,3 +1,5 @@
+<img src="docs/icon.png" width="128" height="128" alt="">
+
 # TUIkit Specs
 
 A spec-driven system for building UI components across programming languages.
